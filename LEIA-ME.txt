@@ -1,0 +1,18 @@
+BARBER NINJA — SITE INSTITUCIONAL (MODELO)
+
+PÁGINAS
+- index.html: página inicial
+- cortes.html: portfólio de cortes e serviços
+- localizacao.html: endereço e mapa incorporado
+- contato.html: WhatsApp, Instagram e informações
+
+PERSONALIZAÇÃO ANTES DE PUBLICAR
+1. Pesquise e substitua "Barber Ninja" pelo nome real, se necessário.
+2. Atualize telefone, endereço, cidade, horários e Instagram.
+3. Substitua os links wa.me/5500000000000 pelo WhatsApp real (55 + DDD + número, apenas dígitos).
+4. No contato.html, substitua seu_instagram pelo usuário real.
+5. Ajuste os preços de exemplo em index.html e cortes.html.
+6. Troque fotos ilustrativas por fotos autorizadas da barbearia e dos cortes.
+7. Em localizacao.html, altere o endereço da busca do mapa para o endereço real.
+
+O projeto usa HTML, CSS e JavaScript puros. Pode ser hospedado no GitHub Pages.
